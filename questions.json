@@ -30,16 +30,7 @@
       ],
       "image": "a21.jpg"
     },
-    {
-      "text": "Quel profil physique t'attire le plus chez une autre personne ?",
-      "choices": [
-        "Sportif et musclé",
-        "Naturel et ordinaire",
-        "Pulpeux et généreux",
-        "Peu importe, c'est l'alchimie qui compte"
-      ],
-      "image": "a22.jpg"
-    },
+ 
     {
       "text": "Si tu devais choisir une seule expérience à vivre en couple, laquelle serait-ce ?",
       "choices": [
@@ -60,16 +51,7 @@
       ],
       "image": "q6.jpg"
     },
-    {
-      "text": "Quel détail physique te ferait immédiatement remarquer un autre partenaire ?",
-      "choices": [
-        "Son visage et son regard",
-        "Son corps et sa silhouette",
-        "Sa poitrine ou ses fesses",
-        "Son sexe et ses muscles"
-      ],
-      "image": "q7.jpg"
-    },
+   
     {
       "text": "Chez un homme ou une femme qui pourrait partager une expérience avec vous, quelle caractéristique serait déterminante ?",
       "choices": [
@@ -100,16 +82,7 @@
       ],
       "image": "q10.jpg"
     },
-    {
-      "text": "Quel type de charme te ferait le plus facilement perdre tes moyens ?",
-      "choices": [
-        "Une personne très sûre d'elle",
-        "Une personne séduisante et mystérieuse",
-        "Une personne très tactile et entreprenante",
-        "Une personne élégante et raffinée"
-      ],
-      "image": "q11.jpg"
-    },
+   
     {
       "text": "Une personne te propose de poursuivre la soirée dans une pièce à part alors que ton conjoint est dans une autre pièce. Que fais-tu ?",
       "choices": [
@@ -170,6 +143,16 @@
       "image": "q2.jpg"
     },
     {
+  "text": "Aimerais-tu organiser une soirée avec deux autres couples et tirer au sort les partenaires avec qui chacun commencera la soirée ?",
+  "choices": [
+    "Oui, le tirage au sort rendrait l'expérience plus excitante",
+    "Oui, mais chacun pourrait accepter ou refuser le résultat",
+    "Je préfère choisir moi-même avec qui commencer",
+    "Je préfère que les trois couples commencent ensemble"
+  ],
+  "image": "q26.jpg"
+},
+    {
       "text": "Si, dans une soirée d'échange, l'autre personne te complimentait directement sur ton corps ou ton sexe en disant qu'il est magnifique, comment réagirais-tu ?",
       "choices": [
         "Ça me plaît",
@@ -209,15 +192,24 @@
       ],
       "image": "q21.jpg"
     },
-    {
-      "text": "Si tu savais que ton conjoint ne te jugerait jamais, quelle envie oserais-tu enfin lui avouer ?",
+{
+      "text": "Quelle règle voudrais-tu absolument fixer avant une soirée à plusieurs ?",
       "choices": [
-        "Mon fantasme de swap",
-        "Mon fantasme de trio ou foursome",
-        "Mon fantasme de gangbang ou d'expérience collective",
-        "Un autre fantasme que je n'ai jamais osé révéler"
+        "Rester dans la même pièce",
+        "Autoriser les chambres séparées",
+        "Pouvoir rejoindre son partenaire à tout moment",
+        "Pouvoir arrêter ou changer d'avis sans justification"
       ],
-      "image": "q22.jpg"
+      "image": "q20.jpg"
+    }, {
+      "text": "Si ton partenaire te demande de le rejoindre dans l'autre chambre :",
+      "choices": [
+        "J'accepte volontiers",
+        "J'accepte si je me sens à l'aise",
+        "Je préfère qu'il revienne",
+        "Je décide selon le moment"
+      ],
+      "image": "q16.jpg"
     }
   ]
 }
