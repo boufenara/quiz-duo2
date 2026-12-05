@@ -75,7 +75,7 @@
 
 <script src="https://unpkg.com/peerjs@1.5.4/dist/peerjs.min.js"></script>
 <script>
-const TOTAL = 20;
+const TOTAL = 50;
 
 // Copie de secours, utilisée seulement si questions.json est introuvable
 // (par exemple si la page est ouverte en double-cliquant sur le fichier).
@@ -120,7 +120,7 @@ const genCode = () => Array.from({length: 5}, () => ALPHABET[Math.floor(Math.ran
 function screenHome() {
   app.innerHTML = `
     <h1>☕ Quiz à deux</h1>
-    <p class="muted">20 questions, pas de bonne réponse. Découvrez ce que l'autre a répondu.</p>
+    <p class="muted"> questions, pas de bonne réponse. Découvrez ce que l'autre a répondu.</p>
     <div class="card">
       <button class="primary" id="btnCreate">Créer une partie</button>
       <p class="sep">— ou —</p>
