@@ -6,7 +6,7 @@
         "Le laisser découvrir cette expérience seul(e), pendant que je fais la même chose ailleurs",
         "Le rejoindre pour partager l'expérience à quatre"
       ],
-      "image": "a2.jpg"
+      "image": "t1.jpg"
     },
     {
       "text": "Deux chambres sont disponibles. Laquelle choisis-tu ?",
@@ -14,7 +14,7 @@
         "Une chambre où je peux entendre mon partenaire sans le voir",
         "Une chambre totalement indépendante, sans savoir ce qui se passe ailleurs"
       ],
-      "image": "a4.jpg"
+      "image": "t2.jpg"
     },
     {
       "text": "Pour une première expérience dans deux chambres séparées, que préfères-tu ?",
@@ -23,7 +23,7 @@
         "Mon partenaire choisit les deux partenaires",
         "Nous nous laissons choisir mutuellement"
       ],
-      "image": "a10.jpg"
+      "image": "t3.jpg"
     },
     {
       "text": "Quel scénario choisirais-tu pour ton partenaire ?",
@@ -33,7 +33,7 @@
         "Une expérience avec un autre couple",
         "Une expérience avec plusieurs couples"
       ],
-      "image": "a11.jpg"
+      "image": "t4.jpg"
     },
     {
       "text": "Tu dois choisir entre deux scénarios pour toi. Lequel préfères-tu ?",
@@ -41,7 +41,7 @@
         "Une rencontre avec trois personnes dans une même chambre",
         "Trois rencontres successives dans trois chambres différentes"
       ],
-      "image": "a14.jpg"
+      "image": "t5.jpg"
     },
     {
       "text": "L'autre partenaire te propose de t'embrasser devant ton conjoint. Que choisis-tu ?",
@@ -51,7 +51,7 @@
         "Un jeu de regards avant de décider",
         "Je préfère que mon partenaire fasse le premier pas"
       ],
-      "image": "a22.jpg"
+      "image": "t6.jpg"
     },
     {
       "text": "Ton partenaire te demande de choisir sa tenue pour une soirée de sexe. Que choisis-tu ?",
@@ -78,16 +78,17 @@
         "Tu le fais avec plaisir",
         "tu le fais en le regardant dans les yeux",
         "tu vas être hesitant(e)"      ],
-      "image": "a47.jpg"
+      "image": "t7.jpg"
     },
     {
       "text": "Si t'es obligé de choisir entre ces deux scénarios le quel tu peux choisir?",
       "choices": [
         "Une soirée où je connais déjà tous les participants et je les trouves très excitants",
         "Une soirée ou je connais la femme et pas l'homme",
-        "une soirée ou je connais l'homme et pas la femme"
+        "une soirée ou je connais l'homme et pas la femme",
+        "Je connais mais les yeux bandés"
       ],
-      "image": "a48.jpg"
+      "image": "t8.jpg"
     },
      {
       "text": "Tu dois choisir entre deux possibilités. Laquelle préfères-tu ?",
@@ -95,7 +96,7 @@
         "Deux partenaires avec un sexe de taille moyenne",
         "Un seul partenaire avec un sexe particulièrement gros"
       ],
-      "image": "a1.jpg"
+      "image": "t9.jpg"
     },
     {
       "text": "Pour une nouvelle rencontre de sexe, tu préfères :",
