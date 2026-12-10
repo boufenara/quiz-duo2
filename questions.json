@@ -60,6 +60,14 @@
       "image": "a23.jpg"
     },
     {
+      "text": "Si tu as les yeux bandés et y a un pertenaire qui te lèche le sexe et après tu sauras que ce n'étais pas un inconnu :",
+      "choices": [
+        "je voudrais continer tant pis!",
+        "arrêter tout de suite!"
+      ],
+      "image": "a23.jpg"
+    },
+    {
       "text": "Que préfères-tu lors de l'échange de couple ?",
       "choices": [
         "Le fait de le faire devant ton conjoint",
@@ -72,9 +80,7 @@
       "text": "Quel serait ton premier critère dans ton choix de partenaire",
       "choices": [
         "Le fait qu'il soit un inconnu",
-        "Le fait qu'il est de l'expérience",
-        "Un corps sportif",
-         "Un sexe particulièrement gros" ],
+        "Grosses parties intimes et peu importe" ],
       "image": "t7.jpg"
     },
     {
@@ -102,7 +108,16 @@
       ],
       "image": "a2.jpg"
     },
-    
+     {
+      "text": "Quelle scène t'excite le plus chez l'autre partenaire",
+      "choices": [
+        "voir les tétons sous le pull",
+        "voir un sexe en éréction sous le pantalon",
+        "carisme du partenaire",
+        "le fait que l'autre partenaire soit nu"
+      ],
+      "image": "q11.jpg"
+    },
     
    
     {
@@ -121,8 +136,24 @@
       ],
       "image": "a8.jpg"
     },
-    
-   
+     {
+      "text": "Quelle scène t'excite le plus",
+      "choices": [
+        "voir deux autre partenaire faire bouger leurs poitrines(bite) très près de toi",
+        "pouvoir toucher un seul partenaire",
+        "envie de mettre ta bouche dans les deux"
+      ],
+      "image": "q11.jpg"
+    },
+   {
+      "text": "Quelle scène t'excite le plus",
+      "choices": [
+        "La double pénétration profonde",
+        "Voir te conjoint baiser",
+        "baiser à plusieurs"
+      ],
+      "image": "q11.jpg"
+    },
   
    
     
@@ -144,7 +175,7 @@
         "Moyen sexe mais à 4"
       ],
       "image": "q22.jpg"
-    },
+    }
    
  
   ]
